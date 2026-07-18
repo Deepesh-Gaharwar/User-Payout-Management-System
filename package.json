@@ -1,0 +1,32 @@
+{
+  "name": "payout-management-system",
+  "version": "1.0.0",
+  "description": "Backend service for managing user advance payouts, reconciliation-based final payouts, withdrawals and failed-payout recovery for affiliate sales.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/utils/seed.js"
+  },
+  "keywords": [
+    "payout",
+    "affiliate",
+    "ledger",
+    "reconciliation"
+  ],
+  "author": "Deepesh",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.6.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
